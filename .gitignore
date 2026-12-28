@@ -1,0 +1,19 @@
+# Environment & secrets (NEVER commit these)
+.env
+.env.*
+!.env.example
+js/config.js
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Logs / temp
+*.log
+npm-debug.log*
+node_modules/
+dist/
+build/

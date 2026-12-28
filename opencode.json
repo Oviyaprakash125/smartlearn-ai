@@ -1,0 +1,16 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "permissions": [
+    { "action": "cloudflare-api_*", "resource": "*", "effect": "allow" },
+    { "action": "opencode_list_mcp_resources", "resource": "cloudflare-api", "effect": "allow" },
+    { "action": "opencode_read_mcp_resource", "resource": "cloudflare-api:*", "effect": "allow" }
+  ],
+  "mcp": {
+    "servers": {
+      "cloudflare-api": {
+        "type": "remote",
+        "url": "https://mcp.cloudflare.com/mcp"
+      }
+    }
+  }
+}
