@@ -10,6 +10,10 @@
       "cloudflare-api": {
         "type": "remote",
         "url": "https://mcp.cloudflare.com/mcp"
+      },
+      "supabase": {
+        "type": "remote",
+        "url": "https://mcp.supabase.com/mcp"
       }
     }
   }

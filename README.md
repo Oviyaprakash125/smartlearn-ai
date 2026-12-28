@@ -107,6 +107,8 @@ Everything is persisted per user in Supabase; PRI, weak topics, dashboard activi
 
 See [SUPABASE_SHARING.md](SUPABASE_SHARING.md) for inviting GitHub collaborators, adding Supabase team members, end-user sign-ups, public deployment URL config, and MCP access.
 
+Live public repo: <https://github.com/Oviyaprakash125/smartlearn-ai>
+
 ## Live Deployment (Cloudflare Pages)
 - **Live URL:** https://smartlearn-ai-9ke.pages.dev
 - **Cloudflare account:** `a85cffbebe6f65d32f1ab714b0bd9c73`, Pages project `smartlearn-ai` (Direct Upload, production branch `main`)
