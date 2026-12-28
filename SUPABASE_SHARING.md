@@ -19,6 +19,17 @@ Anyone can clone the repo, copy `.env.shared.example` → `.env`, run `scripts/s
 
 Free tier allows up to **5 team members** (including you). To share with more people, either rotate invites as needed or have them run their own free Supabase project.
 
+**Current collaborators on this repo:** `Oviyaprakash125` (owner). To add someone as a GitHub collaborator:
+
+```powershell
+& "C:\Program Files\GitHub CLI\gh.exe" api repos/Oviyaprakash125/smartlearn-ai/collaborators -f username="<their-github-username>" -f permission="push" -X PUT
+```
+
+Remove with `-X DELETE`. Only give `admin` permission to people you trust with the repo.
+
+### AI key for shared users
+`GROQ_API_KEY` is configured as a **server-side Edge Function secret** on `illkrehfqrcrdysnisme`, so every signed-in student gets AI assistant, AI mock-interview scoring and AI GD replies without needing their own API key. Never put that key in the repo or `js/config.js`; if you rotate it, update Dashboard → Edge Functions → Secrets.
+
 ## 3. Let other people sign into the app (end users)
 
 They **do not** need a Supabase dashboard invite. They just:
